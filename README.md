@@ -1,6 +1,6 @@
 # Control de Procesos: identificación y control PID de plantas de laboratorio
 
-Laboratorios y proyecto de la asignatura Control de Procesos (Ingeniería Electrónica, Universidad del Quindío, 9.º semestre). Nota: 4,5 / 5,0. Trabajo en equipo.
+Laboratorios y proyecto de la asignatura Control de Procesos (Ingeniería Electrónica, Universidad del Quindío, 9.º semestre). Trabajo en equipo.
 
 ## Qué se hizo
 
